@@ -1,0 +1,97 @@
+{
+  "seed": 20261227,
+  "replicates_per_population_and_event": 1000000,
+  "method": "binomial count simulation; investors independent; same 20-year model",
+  "thresholds": {
+    "tenfold": "17+ wins out of 20: terminal wealth >= 10x initial",
+    "perfect": "20 wins out of 20: terminal wealth 38.3376x initial"
+  },
+  "numpy_version": "2.3.5",
+  "rows": [
+    {
+      "population": 1000,
+      "tenfold": {
+        "individual_probability": 0.0012884140014648438,
+        "expected_count": 1.2884140014648438,
+        "exact_probability_at_least_one": 0.724521231970084,
+        "simulated_probability_at_least_one": 0.723879,
+        "simulated_mean_count": 1.286242
+      },
+      "perfect": {
+        "individual_probability": 9.5367431640625e-07,
+        "expected_count": 0.00095367431640625,
+        "exact_probability_at_least_one": 0.0009532201678953594,
+        "simulated_probability_at_least_one": 0.000915,
+        "simulated_mean_count": 0.000915
+      }
+    },
+    {
+      "population": 10000,
+      "tenfold": {
+        "individual_probability": 0.0012884140014648438,
+        "expected_count": 12.884140014648438,
+        "exact_probability_at_least_one": 0.9999974830109797,
+        "simulated_probability_at_least_one": 0.999999,
+        "simulated_mean_count": 12.885049
+      },
+      "perfect": {
+        "individual_probability": 9.5367431640625e-07,
+        "expected_count": 0.0095367431640625,
+        "exact_probability_at_least_one": 0.009491417149575684,
+        "simulated_probability_at_least_one": 0.009446,
+        "simulated_mean_count": 0.009488
+      }
+    },
+    {
+      "population": 100000,
+      "tenfold": {
+        "individual_probability": 0.0012884140014648438,
+        "expected_count": 128.84140014648438,
+        "exact_probability_at_least_one": 1.0,
+        "simulated_probability_at_least_one": 1.0,
+        "simulated_mean_count": 128.849894
+      },
+      "perfect": {
+        "individual_probability": 9.5367431640625e-07,
+        "expected_count": 0.095367431640625,
+        "exact_probability_at_least_one": 0.09096117788145869,
+        "simulated_probability_at_least_one": 0.090699,
+        "simulated_mean_count": 0.095133
+      }
+    },
+    {
+      "population": 1000000,
+      "tenfold": {
+        "individual_probability": 0.0012884140014648438,
+        "expected_count": 1288.4140014648438,
+        "exact_probability_at_least_one": 1.0,
+        "simulated_probability_at_least_one": 1.0,
+        "simulated_mean_count": 1288.417888
+      },
+      "perfect": {
+        "individual_probability": 9.5367431640625e-07,
+        "expected_count": 0.95367431640625,
+        "exact_probability_at_least_one": 0.6146775532338039,
+        "simulated_probability_at_least_one": 0.614559,
+        "simulated_mean_count": 0.954163
+      }
+    },
+    {
+      "population": 10000000,
+      "tenfold": {
+        "individual_probability": 0.0012884140014648438,
+        "expected_count": 12884.140014648438,
+        "exact_probability_at_least_one": 1.0,
+        "simulated_probability_at_least_one": 1.0,
+        "simulated_mean_count": 12884.289933
+      },
+      "perfect": {
+        "individual_probability": 9.5367431640625e-07,
+        "expected_count": 9.5367431640625,
+        "exact_probability_at_least_one": 0.9999278488772503,
+        "simulated_probability_at_least_one": 0.999924,
+        "simulated_mean_count": 9.534502
+      }
+    }
+  ]
+}
