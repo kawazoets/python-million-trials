@@ -1,0 +1,65 @@
+{
+  "model": {
+    "investors": 1000000,
+    "seed": 20261226,
+    "initial_yen": 1000000,
+    "up_return": 0.19999999999999996,
+    "down_return": -0.19999999999999996,
+    "win_probability": 0.5,
+    "years": 20,
+    "numpy_version": "2.3.5",
+    "rng": "PCG64",
+    "independent_across_investors_and_years": true,
+    "excludes": [
+      "fees",
+      "taxes",
+      "leverage",
+      "cash flows",
+      "common market shocks"
+    ]
+  },
+  "test": "one-sided exact binomial; H0 p=0.5",
+  "alpha": 0.05,
+  "bonferroni_threshold": 5.0000000000000004e-08,
+  "uncorrected_positive_count": 20517,
+  "bonferroni_positive_count": 0,
+  "all_investors_have_zero_advantage": true,
+  "rows": [
+    {
+      "wins_at_least": 15,
+      "individual_p_value": 0.020694732666015625,
+      "observed_count": 20517,
+      "expected_count": 20694.732666015625
+    },
+    {
+      "wins_at_least": 16,
+      "individual_p_value": 0.005908966064453125,
+      "observed_count": 5872,
+      "expected_count": 5908.966064453125
+    },
+    {
+      "wins_at_least": 17,
+      "individual_p_value": 0.0012884140014648438,
+      "observed_count": 1246,
+      "expected_count": 1288.4140014648438
+    },
+    {
+      "wins_at_least": 18,
+      "individual_p_value": 0.00020122528076171875,
+      "observed_count": 212,
+      "expected_count": 201.22528076171875
+    },
+    {
+      "wins_at_least": 19,
+      "individual_p_value": 2.002716064453125e-05,
+      "observed_count": 21,
+      "expected_count": 20.02716064453125
+    },
+    {
+      "wins_at_least": 20,
+      "individual_p_value": 9.5367431640625e-07,
+      "observed_count": 1,
+      "expected_count": 0.95367431640625
+    }
+  ]
+}
