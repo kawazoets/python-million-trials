@@ -1,0 +1,66 @@
+{
+  "seed": 20261226,
+  "investors": 1000000,
+  "selection": "first five years all wins or all losses; evaluate next five independently",
+  "model": "same as chapter 1; win +20%, loss -20%, each 50%",
+  "numpy_version": "2.3.5",
+  "groups": {
+    "first_five_all_wins": {
+      "count": 31308,
+      "next_five_win_counts": [
+        1012,
+        4839,
+        9702,
+        9820,
+        4901,
+        1034
+      ],
+      "next_all_wins": 1034,
+      "next_all_losses": 1012,
+      "next_gain": 15755,
+      "next_loss": 15553,
+      "next_mean_return": 0.003781658362079776,
+      "mean_wealth_year5": 2488319.9999999995,
+      "mean_wealth_year10": 2497729.9761355305,
+      "below_initial_year10": 1012
+    },
+    "first_five_all_losses": {
+      "count": 31232,
+      "next_five_win_counts": [
+        977,
+        4830,
+        9806,
+        9742,
+        4894,
+        983
+      ],
+      "next_all_wins": 983,
+      "next_all_losses": 977,
+      "next_gain": 15619,
+      "next_loss": 15613,
+      "next_mean_return": 0.0009734426229506266,
+      "mean_wealth_year5": 327680.00000000006,
+      "mean_wealth_year10": 327998.9776786886,
+      "below_initial_year10": 31232
+    },
+    "all_investors": {
+      "count": 1000000,
+      "next_five_win_counts": [
+        31104,
+        156583,
+        312055,
+        312862,
+        156274,
+        31122
+      ],
+      "next_all_wins": 31122,
+      "next_all_losses": 31104,
+      "next_gain": 500258,
+      "next_loss": 499742,
+      "next_mean_return": -9.060352000012095e-05,
+      "mean_wealth_year5": 1000578.1504,
+      "mean_wealth_year10": 1000600.9034571773,
+      "below_initial_year10": 622414
+    }
+  }
+}
